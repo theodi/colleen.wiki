@@ -10,8 +10,8 @@ Individual polygons:
 * colour palette
 * style (alpha/texture)
 * motion
-1. node 
-2. face
+* 1. node 
+* 2. face
 * shadow/trail/extension
 * inner shape
 * outer shape
