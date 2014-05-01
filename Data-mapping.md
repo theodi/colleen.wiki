@@ -6,6 +6,8 @@ Each project has a theme and a mode for **individuals** within it (polygons) and
 
 ### Project Variables
 Individual polygons:
+* ID
+* status (active / inactive / ghost)
 * number of sides
 * colour palette
 * style (alpha/texture)
@@ -19,9 +21,10 @@ Individual polygons:
 * sound(s)
 * origin
 
-### Community Variables
 Groups of polygons:
-* project status (i.e. active, primary, secondary, [..], ghost)
+* ID
+* project status (active / inactive / ghost)
+* number of individuals
 * [patina](patina)
 * lighting
 * motion
