@@ -1,4 +1,4 @@
-Define animation variables which require mapping to fluctuating data.
+Definition of variables which require mapping to data.
 
 Each project community/group has a **theme** which determines its look and feel, and a **mode** which defines its behaviour. 
 
@@ -21,8 +21,8 @@ Individual polygons:
 
 ### Community Variables
 Groups of polygons:
-* status (i.e. active, primary, secondary, [..], ghost)
-* patina
+* project status (i.e. active, primary, secondary, [..], ghost)
+* [patina](patina)
 * lighting
 * motion
 * palette
