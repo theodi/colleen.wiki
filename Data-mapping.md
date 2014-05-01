@@ -10,11 +10,21 @@ Individual polygons:
 * colour palette
 * style (alpha/texture)
 * motion
-* 1. node 
-* 2. face
+* .  1. node 
+* .  2. face
 * shadow/trail/extension
 * inner shape
 * outer shape
+* interaction between individuals
 * sound(s)
 * origin
+
+### Community Variables
+Groups of polygons:
+* status (i.e. active, primary, secondary, [..], ghost)
+* patina
+* lighting
+* motion
+* palette
+* interaction across groups
 
