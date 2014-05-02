@@ -8,10 +8,10 @@ Tether is an interactive web application created by @jonobr1 in collaboration wi
 Javascript, Canvas2d, WebGL, Web Audio API
 
 ### Artists
-Kasimir Malevich
-Josef Albers
-Frank Stella
-El Lissitzky
-Paul Klee (gradations)
-Victor Vasarely
-Rothko
+* Kasimir Malevich
+* Josef Albers
+* Frank Stella
+* El Lissitzky
+* Paul Klee (gradations)
+* Victor Vasarely
+* Rothko
