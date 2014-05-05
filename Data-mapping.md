@@ -9,7 +9,7 @@ Individual polygons:
 * ID
 * status (active / inactive / ghost)
 * number of sides
-* colour palette
+* [colour palette](colour-palette)
 * style (alpha/texture)
 * motion
 * .  1. node 
@@ -30,6 +30,6 @@ Groups of polygons:
 * [patina](patina)
 * lighting
 * motion
-* [palette](colour palette)
+* [colour palette](colour-palette)
 * interaction across groups
 
