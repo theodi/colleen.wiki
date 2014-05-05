@@ -1,3 +1,5 @@
+DRAFT in progess
+
 Definition of variables which require mapping to data.
 
 Each project community/group has a **theme** which determines its look and feel, and a **mode** which defines its behaviour. 
