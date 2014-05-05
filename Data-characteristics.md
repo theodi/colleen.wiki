@@ -4,6 +4,7 @@
 * Most active time
 * Most active day of the week
 * Least active time of day (UTC)
+* User acceleration rates
 
 `need more project specific info here related to the actual classifications`
 
