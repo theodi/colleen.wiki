@@ -14,6 +14,8 @@ Individual polygons:
 * motion
 * .  1. node 
 * .  2. face
+* .  3. vector
+* .  4. speed
 * shadow/trail/extension
 * inner shape
 * outer shape
@@ -28,6 +30,6 @@ Groups of polygons:
 * [patina](patina)
 * lighting
 * motion
-* palette
+* [palette](colour palette)
 * interaction across groups
 
