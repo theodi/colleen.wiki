@@ -6,7 +6,7 @@ DRAFT in progress
 * Most active time
 * Most active day of the week
 * Least active time of day (UTC)
-* User acceleration rates (KS: need to doublecheck what JF means by this)
+* User acceleration rates `(KS: need to doublecheck what JF means by this)`
 
 `need more project specific info here related to the actual classifications`
 
