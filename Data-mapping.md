@@ -12,6 +12,17 @@ Each project community/group has a **theme** which determines its look and feel,
 Each project has a theme and a mode for **individuals** within it (polygons) and for the **community** as a whole.
 
 ### Project Variables
+Groups of polygons:
+* ID
+* project status (active / inactive / ghost)
+* [popularity](Popularity) (rank of project with most users over set timeframe)
+* number of individuals
+* [patina](patina)
+* lighting
+* motion
+* [colour palette](colour-palette)
+* interaction across groups
+
 Individual polygons:
 * ID
 * status (active / inactive / ghost)
@@ -30,13 +41,5 @@ Individual polygons:
 * sound(s)
 * origin
 
-Groups of polygons:
-* ID
-* project status (active / inactive / ghost)
-* number of individuals
-* [patina](patina)
-* lighting
-* motion
-* [colour palette](colour-palette)
-* interaction across groups
+
 
