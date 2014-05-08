@@ -1,4 +1,9 @@
-DRAFT in progess
+DRAFT in progress
+
+- Data > Information > Knowledge - Colleen is not about this, it's about exploring the raw, exploring the feeling/essence… the depth in data
+- the key is to elucidate that there is constant human effort happening to analyse the data sets for science
+- less visualising data, more visualising human effort
+
 
 Definition of variables which require mapping to data.
 
