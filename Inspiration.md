@@ -19,7 +19,6 @@ Javascript, Canvas2d, WebGL, Web Audio API
 * Victor Vasarely
 * Rothko
 * Alexander Rodchenko
+* Kandinsky
 
-### Malevich
 
-Black Square 1915
