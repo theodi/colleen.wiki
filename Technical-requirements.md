@@ -12,3 +12,7 @@ depending on availability of the former.
 for the interim install, all can be hosted on a standalone machine (laptop) with ideally a connection to the internet to get live Zoon data.
 
 for the eventual public/live version, we need to determine if it is possible for the commissioning organisation to host a Node.js app backed by Mongodb.
+
+* does it matter about where the data is stored (geographically, EU vs US licensing)
+
+* usage analytics must be built in. To discuss with BBC
