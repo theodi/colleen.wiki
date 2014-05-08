@@ -7,6 +7,9 @@ Tether is an interactive web application created by @jonobr1 in collaboration wi
 
 Javascript, Canvas2d, WebGL, Web Audio API
 
+### Web Analysis Tool
+[Open Web Analytics](http://www.openwebanalytics.com/)
+
 ### Artists
 * Kasimir Malevich
 * Josef Albers
@@ -15,4 +18,8 @@ Javascript, Canvas2d, WebGL, Web Audio API
 * Paul Klee (gradations)
 * Victor Vasarely
 * Rothko
+* Alexander Rodchenko
 
+### Malevich
+
+Black Square 1915
