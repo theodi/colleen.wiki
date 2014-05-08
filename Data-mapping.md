@@ -12,16 +12,15 @@ Each project community/group has a **theme** which determines its look and feel,
 Each project has a theme and a mode for **individuals** within it (polygons) and for the **community** as a whole.
 
 ### Questions
-* What happens when there is no user activity?
-* Where do the polygons emerge from (display location)?
+* How are the polygons placed (location)?
 * How do we keep the animation sparse?
 * Should projects appear at the same time or individually? If individually, how is the active project chosen?
-* 
+* What happens when there is no user activity?
 
 ### Rules
 * Only 2D shapes and motion
 * Shapes should be geometric but as if [hand drawn](http://www.pinterest.com/pin/515662226056773834/) 
-* 
+* Motion should be smooth but slow, subtle, elegant
 
 ### Project Variables
 Groups of polygons:
