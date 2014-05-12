@@ -22,9 +22,9 @@ Javascript, Canvas2d, WebGL, Web Audio API
 * Kandinsky
 
 ### Milton
-The other shape, If shape it might be called that shape had none Distinguishable in member, joint, or limb, Or substance might be called that shadow seemed, For each seemed either
--- John Milton, Paradise Lost
+`The other shape, If shape it might be called that shape had none Distinguishable in member, joint, or limb, Or substance might be called that shadow seemed, For each seemed either...`
+-- John Milton, Paradise Lost (1667)
 
 ### projects
-[http://www.moonmoonmoonmoon.com/](http://www.moonmoonmoonmoon.com/) Ai Weiwei & Olafur Eliasson
+* [http://www.moonmoonmoonmoon.com/](http://www.moonmoonmoonmoon.com/) Ai Weiwei & Olafur Eliasson
 
