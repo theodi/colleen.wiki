@@ -1,5 +1,10 @@
-
+### longevity
 * hosting maintenance (server-side and client-side: browser upgrades, security, etc )
 * on-going documentation and usage analysis
-* zooniverse data reliability and format
-* 
+* zoon data: reliability and format
+* who's responsible?
+
+### interim launch
+* network connectivity
+* time to prep trailer (and content for)
+* KS absence (standby cover?)
