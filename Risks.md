@@ -8,3 +8,9 @@
 * network connectivity
 * time to prep trailer (and content for)
 * KS absence (standby cover?)
+
+### other
+* database growth (size)
+* what is likely to break? client and server side
+* ISP fail?
+
