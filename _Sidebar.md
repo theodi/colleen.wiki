@@ -10,6 +10,7 @@
 * [Patina](patina)
 * [Popularity](Popularity)
 * [Risk register](Risk register)
+* [Tech docs](Tech docs)
 * [Technical requirements](Technical requirements)
 * [Zoon Data characteristics](Zoon Data characteristics)
 * [Zoon links resources](Zoon links resources)
