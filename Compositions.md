@@ -1,3 +1,5 @@
+###First approach to log polygon nodes 20140519
+
 * based on canvas res = 1920*1080
 * origin at centre (910*540)
 * all coordinates from origin
@@ -66,7 +68,7 @@ TopRight
 -99, 159,
 -97, 103
 
-
+JSON format
 {"1":[-78, -362, -74, -166, 71, -162, 71, -355],
 "2":[94, -222, 96, -20, 291, -11, 283, -213],
 "3":[329, 38, 283, 139, 389, 191,436, 95],
