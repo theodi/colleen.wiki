@@ -89,5 +89,5 @@ TopRight
 "7":[-485, -31, -482, 35, -339, 40, -337, -26],
 "8":[-388, 100, -392, 154, -99, 159, -97, 103]}
 
-![comp_01 sketch](https://github.com/theodi/colleen/blob/master/images/comp_01.png)
+![comp_01 sketch](https://raw.githubusercontent.com/theodi/colleen/master/images/comp_01.png)
 
