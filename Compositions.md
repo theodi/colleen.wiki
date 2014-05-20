@@ -7,6 +7,7 @@ Each composition requires
 * polygon nodes 
 
 
+
 ###First approach to log polygon nodes 20140519
 
 * based on canvas res = 1920*1080
@@ -88,5 +89,5 @@ TopRight
 "7":[-485, -31, -482, 35, -339, 40, -337, -26],
 "8":[-388, 100, -392, 154, -99, 159, -97, 103]}
 
-
+![comp_01 sketch](https://github.com/theodi/colleen/blob/master/images/comp_01.png)
 
