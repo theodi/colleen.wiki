@@ -1,3 +1,12 @@
+###Second approach to log polygon nodes 20140520
+
+Each composition requires
+* a primary layout of all polygons positioned in a single illustrator doc, on a single layer
+* polygons labelled in priority order by using HEX values of the stroke - #000000 is premier, then #111111, etc
+* a rotation amount (de-rotate any that are at an angle before SVG export)
+* polygon nodes 
+
+
 ###First approach to log polygon nodes 20140519
 
 * based on canvas res = 1920*1080
