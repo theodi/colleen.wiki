@@ -15,3 +15,6 @@
 * what is likely to break? client and server side (minimised by using [Heroku](https://www.heroku.com/))
 * platform fail - we have to trust someone
 
+### API
+* the endpoint is open to anyone (potential for someone to repeatedly ask for data). Ask Zoon if they have any problems. Check Heroku can monitor this type of activity. Drink camomile tea.
+
