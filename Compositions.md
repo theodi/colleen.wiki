@@ -1,3 +1,11 @@
+###Update on polygon nodes 20140522
+
+* a primary layout of all polygons positioned in a single illustrator doc, on a single layer
+* each polygon can be named in the layer options. In here we can add ID, rotation, etc, and the values get exported in the SVG file. Characters accepted inc `: . - _` Using `"` or `{` crashed Illustrator CS5.
+* Raphael vs SPot (?) `GB can you expand?`
+* colour palettes will be stored outside of the SVG in a JSON file
+* origin of group - in Illustrator move the artboard top left to the centre of the composition layout so that the SVG export gives absolute values from the centre too.
+
 ###Second approach to log polygon nodes 20140520
 
 Each composition requires
@@ -5,8 +13,6 @@ Each composition requires
 * polygons labelled in priority order by using HEX values of the stroke - #000000 is premier, then #111111, etc
 * a rotation amount (de-rotate any that are at an angle before SVG export)
 * polygon nodes 
-
-
 
 ###First approach to log polygon nodes 20140519
 
