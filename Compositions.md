@@ -2,6 +2,8 @@
 
 * a primary layout of all polygons positioned in a single illustrator doc, on a single layer
 * each polygon can be named in the layer options. In here we can add ID, rotation, etc, and the values get exported in the SVG file. Characters accepted inc `: . - _` Using `"` or `{` crashed Illustrator CS5.
+
+![yournamehere_label](https://cloud.githubusercontent.com/assets/1784280/3069243/ec54a7b6-e298-11e3-91d9-c047d665073a.png)
 * format ID:x_ROTATE:num_s   where ID = polygon ranking 0 = first priority; ROTATE=num = rotation in degrees, i.e. r-38; p = p or b for polygon or bounding box; NOTES: what else! t or f for active or inactive; r=t or f for whether the shape is allowed to rotate even if starting pos r=o; 
 * move to SnapSVG for rendering/importing `GB to expand on why`
 * colour palettes will be stored outside of the SVG in a JSON file
