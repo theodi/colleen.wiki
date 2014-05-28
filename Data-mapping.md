@@ -23,16 +23,15 @@ Each project has a theme and a mode for **individuals** within it (polygons) and
 * Motion should be smooth but slow, subtle, elegant
 
 ### Project Variables
-Groups of polygons:
-* ID
-* project status (active / inactive / ghost)
+* title
+* project status (active / inactive / trail)
 * [popularity](Popularity) (rank of project with most users over set timeframe)
-* number of individuals
+* number of polygons
 * [patina](patina)
 * lighting
-* motion
+* animation
 * [colour palette](colour-palette)
-* interaction across groups
+* polygon interaction
 
 Individual polygons:
 * ID
