@@ -11,7 +11,8 @@ Javascript, Canvas2d, WebGL, Web Audio API
 [Open Web Analytics](http://www.openwebanalytics.com/)
 
 ### Artists
-* Kasimir Malevich
+* Kasimir Malevich (suprematism)
+* Liubov Popova
 * Josef Albers
 * Frank Stella
 * El Lissitzky
