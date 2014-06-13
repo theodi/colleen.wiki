@@ -1,10 +1,10 @@
 The set of projects used by the application are specified in:
 client/data/src/projects.json
 
-Project sets that have been used for testing are in the same folder with different suffixes, e.g.:
+Test project sets are in the same folder with different suffixes, e.g.:
 client/data/src/projects_anim_test.json
 
-Individual project have an SVG file that gives the shape geometry and a rule file in JSON format. These files are saved in:
+Individual projects require an SVG file that specifies the shape geometry and a rule file in JSON format. These files are saved in:
 client/data/src/
 
 
