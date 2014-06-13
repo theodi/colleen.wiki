@@ -8,6 +8,7 @@
 * [Interim install](Interim install)
 * [License](License)
 * [Patina](patina)
+* [Project Rules](Project Rules)
 * [Popularity](Popularity)
 * [Risk register](Risk register)
 * [Tech docs](Tech docs)
