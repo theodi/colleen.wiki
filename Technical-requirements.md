@@ -15,4 +15,4 @@ for the eventual public/live version, we need to determine if it is possible for
 
 ### Notes
 * does it matter about where the data is stored (geographically, EU vs US licensing)
-* usage analytics must be built in. To discuss with BBC
+* usage analytics must be built in. ODI Google Analytics will be applied, plus some Heroku stuff for back end?
