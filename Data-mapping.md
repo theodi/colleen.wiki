@@ -11,11 +11,17 @@ Each project community/group has a **theme** which determines its look and feel,
 
 Each project has a theme and a mode for **individuals** within it (polygons) and for the **community** as a whole.
 
-### Questions
+### Questions for animation
 * How are the polygons placed (location)?
 * How do we keep the animation sparse?
 * Should projects appear at the same time or individually? If individually, how is the active project chosen?
 * What happens when there is no user activity?
+* When a project moves to the foreground, how does the transition work?
+does it scale up from its background position to the centre, and the previous foreground one scale down back to its original position? or perhaps it fades out and back in again larger? 
+* Does everyone see roughly the same thing, i.e. does the server-side know which project is foregrounded, and updates the client accordingly?
+* Is there a difference in the animation rules depending on whether the project is in the foreground?
+* How are the projects positioned in the background, and should this be determined server-side? 
+
 
 ### Rules
 * Only 2D shapes and motion
@@ -50,6 +56,5 @@ Individual polygons:
 * interaction between individuals
 * sound(s)
 * origin
-
 
 
