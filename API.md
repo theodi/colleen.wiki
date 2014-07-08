@@ -9,6 +9,11 @@
 
 * Use [http://www.timestampconvert.com/](http://www.timestampconvert.com/)
 
+* Asteroid example:
+
+`curl -H "Accept: application/vnd.zooevents.v1+json" "http://event.zooniverse.org/classifications/asteroid?from=1404731183000&to=1404817583000&per_page=5&page=0" `
+
+
 ### getProjects
 [{
 name: "andromeda",
