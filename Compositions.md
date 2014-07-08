@@ -1,3 +1,6 @@
+### Update on polygons 20140708
+* each composition created in a single layer [TO BE COMPLETED]
+
 ###Update on polygon nodes 20140522
 
 * a primary layout of all polygons positioned in a single illustrator doc, on a single layer
