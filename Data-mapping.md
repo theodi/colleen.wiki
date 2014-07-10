@@ -22,6 +22,20 @@ does it scale up from its background position to the centre, and the previous fo
 * Is there a difference in the animation rules depending on whether the project is in the foreground?
 * How are the projects positioned in the background, and should this be determined server-side? 
 
+### Project Positioning and Activity - n-body
+* Projects are positioned in the world in an n-body model, where mass and radius are determined by the project data. 
+* n-body choreography gives us objects orbiting in a set pattern. some of these can become unstable and more interesting chaotic orbits occur. fluctuating mass or radius of an object would disrupt the pattern.
+* -- how can we disrupt without the object falling out of the world?
+* -- what elements of the data provide the mass and radius of the objects
+* Can some of these n-body anims be used as internal project animations (open source JS code avail for both the below (and stack more out there):
+
+1. [http://rectangleworld.com/blog/archives/1018](http://rectangleworld.com/blog/archives/1018)
+1. [http://mbostock.github.io/protovis/ex/nbody.html](http://mbostock.github.io/protovis/ex/nbody.html)
+
+
+### Project Positioning and Activity - network
+* Each project is tagged
+* Tag counts and relationship create a web-like structute of the projects
 
 ### Rules
 * Only 2D shapes and motion
