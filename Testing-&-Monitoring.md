@@ -24,6 +24,7 @@ integration    | worker    | worker.js | startScheduler | tbd
  unit    | worker    | worker.js |  | tbd
  unit    | worker    | worker.js |  | tbd
  unit    | worker    | worker.js |  | tbd
+ unit    | worker    | worker.js |  | tbd
  unit    | server    | server.js | sensible action if projects.json file is missing
  unit    | server    | server.js | hello
 
