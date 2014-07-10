@@ -10,23 +10,35 @@ test type | component | file | function | test description
  unit    | worker    | worker.js | worker_init | sensible action if config.json file is missing
  unit    | worker    | worker.js | worker_init | loads project list from projects.json file
  unit    | worker    | worker.js | worker_init | sensible action if projects.json file is missing
- unit    | worker    | worker.js | updateTimeSeriesInterval | tbd
- unit    | worker    | worker.js | removeTimeSeriesItems | tbd
- unit    | worker    | worker.js | getZooonAPIProjects (sic)| not actually used anywhere, even correctly spelled
- unit    | worker    | worker.js | startLoop | not used (?)
-integration    | worker    | worker.js | startScheduler | tbd
- unit    | worker    | worker.js | fetchNext | tbd
- unit    | worker    | worker.js | fetchProjectData | tbd
- unit    | worker    | worker.js | removeClassifications | tbd
- unit    | worker    | worker.js | setProjectsUpdateTime | tbd
- unit    | worker    | worker.js | updateTimeSeries | tbd
- unit    | worker    | worker.js |  | tbd
- unit    | worker    | worker.js |  | tbd
- unit    | worker    | worker.js |  | tbd
- unit    | worker    | worker.js |  | tbd
- unit    | worker    | worker.js |  | tbd
+ integration    | worker    | worker.js | startWorker | tbd
+ integration    | worker    | worker.js | startLoop | not used (?)
+ integration    | worker    | worker.js | startScheduler | tbd
+ integration    | worker    | worker.js | startFetch | tbd
+ integration    | worker    | worker.js | fetchNext | tbd
+ integration    | worker    | worker.js | endFetch | tbd
+ unit    | worker    | worker.js | fetchProjectData | too much going on in this, should be decomposed
+ unit    | worker    | worker.js | getTimeOfLastProjectUpdate | returns correct time if project exists & has update
+ unit    | worker    | worker.js | getTimeOfLastProjectUpdate | returns None if project does not exist or no updates
+ unit    | worker    | worker.js | getTimeOfLastProjectUpdate | throws error if project table doesn't exist
+ unit    | worker    | worker.js | removeClassifications | successfully removes correct classifications 
+ unit    | worker    | worker.js | removeClassifications | throws error if project table doesn't exit
+ unit    | worker    | worker.js | removeClassifications | throws error if given updateMS time in future
+ unit    | worker    | worker.js | setProjectsUpdateTime | successfully sets update time for project given sane input
+ unit    | worker    | worker.js | setProjectsUpdateTime | throws error if project table doesn't exist
+ integration    | worker    | worker.js | startUpdateTimeSeries | tbd
+ integration    | worker    | worker.js | updateNextTimeSeries | tbd
+ integration    | worker    | worker.js | endUpdateTimeSeries | tbd
+ unit    | worker    | worker.js | updateTimeSeries | successfully updates timeseries given sane data
+ unit    | worker    | worker.js | updateTimeSeries | throws error if timeseries table doesn't exit
+ unit    | worker    | worker.js | updateTimeSeriesInterval | this will need MANY tests as it does updates on many timescales and two different data types
+ unit    | worker    | worker.js | removeTimeSeriesItems | successfully removes items given sensible input
+ unit    | worker    | worker.js | removeTimeSeriesItems | throws error if project table doesn't exit
+ unit    | worker    | worker.js | removeTimeSeriesItems | throws error if given updateMS time in future
+ unit    | worker    | worker.js | ~~getZooonAPIProjects~~ (sic)| not actually used anywhere, even correctly spelled
  unit    | server    | server.js | sensible action if projects.json file is missing
- unit    | server    | server.js | hello
+ unit    | server    | server.js | sensible action if config.json file is missing
+ unit    | server    | routes/classifications.js | for each route, correct response with sensible input
 
 ### To Do
 * ensure error logging is specific and relevant to the error, so Heroku logs can be understood.
+* refactor where possible to remove repetitive code and make more modular and maintainable
