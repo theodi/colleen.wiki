@@ -39,6 +39,7 @@ test type | component | file | function | test description
  unit    | server    | server.js | sensible action if config.json file is missing
  unit    | server    | routes/classifications.js | for each route, correct response with sensible input
 
+
 ### To Do
 * ensure error logging is specific and relevant to the error, so Heroku logs can be understood.
 * refactor where possible to remove repetitive code and make more modular and maintainable
