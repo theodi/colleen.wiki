@@ -1,4 +1,4 @@
-### DRAFT in progress
+### DRAFT in progress [THIS IS WAY OUT OF DATE JF 2014/07/10]
 
 main work will be webpage which renders data about classifications fed by ajax calls to a dataserver endpoint.
 
@@ -15,4 +15,4 @@ for the eventual public/live version, we need to determine if it is possible for
 
 ### Notes
 * does it matter about where the data is stored (geographically, EU vs US licensing)
-* usage analytics must be built in. ODI Google Analytics will be applied, plus some Heroku stuff for back end?
+* usage analytics must be built in. ODI Google Analytics applied
