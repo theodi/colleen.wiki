@@ -37,6 +37,8 @@ does it scale up from its background position to the centre, and the previous fo
 * Each project is tagged
 * Tag counts and relationship create a web-like structute of the projects
 
+
+
 ### Rules
 * Only 2D shapes and motion
 * Shapes should be geometric but as if [hand drawn](http://www.pinterest.com/pin/515662226056773834/) 
