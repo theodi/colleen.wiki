@@ -33,11 +33,16 @@ does it scale up from its background position to the centre, and the previous fo
 1. [http://mbostock.github.io/protovis/ex/nbody.html](http://mbostock.github.io/protovis/ex/nbody.html)
 
 
-### Project Positioning and Activity - network
+### Project Positioning and Activity - network graph
 * Each project is tagged
-* Tag counts and relationship create a web-like structute of the projects
-
-
+* Tag/relationship counts create a web-like structure of the projects
+* As a test I used this [table](https://docs.google.com/a/theodi.org/spreadsheets/d/1pCePAG_VaTgwdSHhzFRXN5HBDtoLXZfTISOUOp4QtP4/edit#gid=0) to create a network in Fusion Tables, simply subjectively assigning projects other projects that are similar in some way. 
+* We can create relationships between projects by calculating something like the classifications/users and looking at nearest neighbours within a range. Obvs need testing to see if this would fluctuate enough. I think if weighted correctly it would.
+* As relationships change the proximity and connections change and the projects will attract or repel each other.
+* Q: Would we need to add a continual 'bounce' by oscillation between the last few relationships
+* Q: What timeframe should the relationship table be updated
+* Q: how would be motion be determined 
+* See [http://getspringy.com/](http://getspringy.com/) & [http://arborjs.org/](http://arborjs.org/)
 
 ### Rules
 * Only 2D shapes and motion
