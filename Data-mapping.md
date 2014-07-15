@@ -22,19 +22,19 @@ does it scale up from its background position to the centre, and the previous fo
 * Is there a difference in the animation rules depending on whether the project is in the foreground?
 * How are the projects positioned in the background, and should this be determined server-side? 
 
-### Project Positioning and Activity - n-body
-* Projects are positioned in the world in an n-body model, where mass and radius are determined by the project data. 
-* n-body choreography gives us objects orbiting in a set pattern. some of these can become unstable and more interesting chaotic orbits occur. fluctuating mass or radius of an object would disrupt the pattern.
-* -- how can we disrupt without the object falling out of the world?
-* -- what elements of the data provide the mass and radius of the objects
-* Can some of these n-body anims be used as internal project animations (open source JS code avail for both the below (and stack more out there):
+### Project Animation - n-body 
+* n-body choreography gives us objects orbiting in a set pattern. 
+* -- how can we disrupt without the object falling out of the world? We can't they are fragile systems and we lose the objects if trajectory disrupted.
+* -- what elements of the data provide the mass and radius of the objects? The classification timeseries data can be used to control the speed of the objects
+* Objects can appear or disappear (in priority - ID - order) related to numbers of users on the project.
+* Open source JS code avail for both the below (and stack more out there):
 
 1. [http://rectangleworld.com/blog/archives/1018](http://rectangleworld.com/blog/archives/1018)
 1. [http://mbostock.github.io/protovis/ex/nbody.html](http://mbostock.github.io/protovis/ex/nbody.html)
 1. [http://www.princeton.edu/~rvdb/WebGL/nBody.html](http://www.princeton.edu/~rvdb/WebGL/nBody.html)
 
 
-### Project Positioning and Activity - network graph
+### Project Positioning and Activity - network graph NEEDS UPDATING
 * Each project is tagged
 * Tag/relationship counts create a web-like structure of the projects
 * As a test I used this [table](https://docs.google.com/a/theodi.org/spreadsheets/d/1pCePAG_VaTgwdSHhzFRXN5HBDtoLXZfTISOUOp4QtP4/edit#gid=0) to create a network in Fusion Tables, simply subjectively assigning projects other projects that are similar in some way. 
