@@ -31,6 +31,7 @@ does it scale up from its background position to the centre, and the previous fo
 
 1. [http://rectangleworld.com/blog/archives/1018](http://rectangleworld.com/blog/archives/1018)
 1. [http://mbostock.github.io/protovis/ex/nbody.html](http://mbostock.github.io/protovis/ex/nbody.html)
+1. [http://www.princeton.edu/~rvdb/WebGL/nBody.html](http://www.princeton.edu/~rvdb/WebGL/nBody.html)
 
 
 ### Project Positioning and Activity - network graph
