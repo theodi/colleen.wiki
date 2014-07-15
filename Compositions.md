@@ -1,5 +1,13 @@
 ### Update on polygons 20140708
-* each composition created in a single layer [TO BE COMPLETED]
+* each composition created in a single layer and given labels (in illustrator) of 
+
+1. i1 through to 1XX for parents
+1. children i1.1 or i5.1 (where number matches parent)
+1. grandchildren i1.1.1 (where number matches parent)
+
+* all rotated objects should be set back to 0 (horizontal) and the rotation noted and stored in the JSON
+* compositions need to have a centred origin (set the artboard top-left corner in the centre of the composition)
+* save as SVG [check the labels are not appended with underscores - some weird editing issues with this. You may need to edit the label and then edit it back]
 
 ###Update on polygon nodes 20140522
 
