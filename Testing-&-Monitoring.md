@@ -1,5 +1,9 @@
 ### Tests
 
+The test scripts test the main workers.
+
+We are using the [Jasmine-node](https://github.com/mhevery/jasmine-node) framework.
+
 test type | component | file | function | test description
 ----------|-----------|------|----------|-----------------
  unit    | worker    | worker.js | connect | successfully connects to DB  
@@ -37,8 +41,11 @@ test type | component | file | function | test description
  unit    | worker    | worker.js | ~~getZooonAPIProjects~~ (sic)| not actually used anywhere, even correctly spelled
  unit    | server    | server.js | sensible action if projects.json file is missing
  unit    | server    | server.js | sensible action if config.json file is missing
- unit    | server    | routes/classifications.js | for each route, correct response with sensible input
+ unit    | server    | routes/ classifications.js | for each route, correct response with sensible input
 
+### Monitoring
+
+Some stuff about Heroku and New Relic here please
 
 ### To Do
 * ensure error logging is specific and relevant to the error, so Heroku logs can be understood.
