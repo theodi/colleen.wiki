@@ -7,6 +7,7 @@
 * [Inspiration](Inspiration)
 * [Interim install](Interim install)
 * [License](License)
+* [Links for website](Links for website)
 * [Patina](patina)
 * [Project Rules](Project Rules)
 * [Popularity](Popularity)
