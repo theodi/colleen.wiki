@@ -1,5 +1,6 @@
 * [About this project](About this project)
 * [API](API)
+* [Audio](Audio)
 * [Colour Palette](colour palette)
 * [Compositions](Compositions)
 * [Data Mapping](Data mapping)
