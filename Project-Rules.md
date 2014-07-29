@@ -7,6 +7,7 @@ client/data/src/projects_anim_test.json
 Individual projects require an SVG file that specifies the shape geometry and a rule file in JSON format. These files are saved in:
 client/data/src/
 
+Shape IDs are pulled from the SVG file. Parents and Children are accepted 1, 1.1, 1.2 etc but not grandchildren. IDs can be grouped into an array to apply an animation to a bunch of objects.
 
 ### Project Rule files
 
