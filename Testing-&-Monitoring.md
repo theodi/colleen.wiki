@@ -2,6 +2,28 @@
 
 The test scripts test the main workers.
 
+### Working tests
+server.js - API between our local database and a client (index.html, chart.html). the timeseries data
+
+* checks that it can make a call to the endpoints and it gets a response in JSON format
+* test currently says if I call this do I get JSON back.
+* enhanced testing would be to check the format of the JSON to see if it's exactly what we need. Not needed as format errors caught elsewhere.
+
+worker.js - background process that asks the Zooniverse API for data and stores that data in the correct format in the local database. It also calculates the timeseries transformations on the data stored locally to populate another table in the same database.
+
+* test retrieves data from the Zooniverse API and puts it into test a database and compares contents of the data received to a chunk of hardcoded data in the correct format. This tests the worker.js code, and should be run each time worker.js is changed to ensure the data retrieval process isn't broken.
+
+
+
+
+
+
+
+
+
+
+
+
 We are using the [Jasmine-node](https://github.com/mhevery/jasmine-node) framework.
 
 test type | component | file | function | test description
