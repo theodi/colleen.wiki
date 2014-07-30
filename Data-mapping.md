@@ -11,6 +11,20 @@ Each project community/group has a **theme** which determines its look and feel,
 
 Each project has a theme and a mode for **individuals** within it (polygons) and for the **community** as a whole.
 
+### Charting Tool
+http://quiet-cove-8120.herokuapp.com/chart.html
+
+Config in `client/js/chart.js`
+
+For interval set the number of seconds, on line 15. Currently its 86400 for a day, set to 3600 for an hour
+this.intervalSecs = 86400; // 3600; //
+
+For date range change lines 73 and 74. The second figure for months is 0 indexed, so  5 = June and 6 = July.
+
+`this.pickerStartDate = new Date(Date.UTC(2014, 5, 10));`
+
+`this.pickerEndDate = new Date(Date.UTC(2014, 6, 10));`
+
 ### Questions for animation
 * How are the polygons placed (location)?
 * How do we keep the animation sparse?
@@ -19,8 +33,8 @@ Each project has a theme and a mode for **individuals** within it (polygons) and
 * When a project moves to the foreground, how does the transition work?
 does it scale up from its background position to the centre, and the previous foreground one scale down back to its original position? or perhaps it fades out and back in again larger? 
 * Does everyone see roughly the same thing, i.e. does the server-side know which project is foregrounded, and updates the client accordingly?
-* Is there a difference in the animation rules depending on whether the project is in the foreground?
-* How are the projects positioned in the background, and should this be determined server-side? 
+* Is there a difference in the animation rules depending on whether the project is in the foreground? NO
+* How are the projects positioned in the background, and should this be determined server-side? This is done with the graph network layout tool. Project relationships are defined in a CSV based on similarity of content (JF defined)
 
 ### Project Animation - n-body 
 * n-body choreography gives us objects orbiting in a set pattern. 
