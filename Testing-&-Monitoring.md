@@ -15,8 +15,11 @@ worker.js - background process that asks the Zooniverse API for data and stores 
 
 Tests not done
 * housekeeping - to check the un-required data isn't backing up in the database
-* timeseries - to check the timeseries data is correct (can be matched to a hardcoded timeseries in the same way that the zoon API data is tested.
+* timeseries - to check the timeseries data is correct (can be matched to a hardcoded timeseries in the same way that the zoon API data is tested
 
+KS Concerns around node.js rather than python
+* what will happen to the database if it gets a lot of users?
+* 
 
 We are using the [Jasmine-node](https://github.com/mhevery/jasmine-node) framework.
 Note - had to rollback Jasmine-node version to prevent tests hanging.
@@ -64,6 +67,8 @@ test type | component | file | function | test description
 ### Monitoring
 
 Some stuff about Heroku and New Relic here please
+Heroku cannot 
+
 
 ### To Do
 * ensure error logging is specific and relevant to the error, so Heroku logs can be understood.
