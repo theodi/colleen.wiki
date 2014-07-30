@@ -11,20 +11,16 @@ server.js - API between our local database and a client (index.html, chart.html)
 
 worker.js - background process that asks the Zooniverse API for data and stores that data in the correct format in the local database. It also calculates the timeseries transformations on the data stored locally to populate another table in the same database.
 
-* test retrieves data from the Zooniverse API and puts it into test a database and compares contents of the data received to a chunk of hardcoded data in the correct format. This tests the worker.js code, and should be run each time worker.js is changed to ensure the data retrieval process isn't broken.
+* test retrieves data from the zoon API and puts it into test a database and compares contents of the data received to a chunk of hardcoded data in the correct format. This tests the worker.js code, and should be run each time worker.js is changed to ensure the data retrieval process isn't broken.
 
-
-
-
-
-
-
-
-
-
+Tests not done
+* housekeeping - to check the un-required data isn't backing up in the database
+* timeseries - to check the timeseries data is correct (can be matched to a hardcoded timeseries in the same way that the zoon API data is tested.
 
 
 We are using the [Jasmine-node](https://github.com/mhevery/jasmine-node) framework.
+Note - had to rollback Jasmine-node version to prevent tests hanging.
+
 
 test type | component | file | function | test description
 ----------|-----------|------|----------|-----------------
