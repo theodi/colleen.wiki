@@ -18,13 +18,12 @@ Tests not done
 * timeseries - to check the timeseries data is correct (can be matched to a hardcoded timeseries in the same way that the zoon API data is tested
 
 KS Concerns around node.js rather than python
-* what will happen to the database if it gets a lot of users?
-* 
+* what will happen to the database if it gets a lot of users? - no answer to this yet. load balancing? How does Heroku manage this?
 
 We are using the [Jasmine-node](https://github.com/mhevery/jasmine-node) framework.
-Note - had to rollback Jasmine-node version to prevent tests hanging.
+Note - KS had to rollback Jasmine-node version to prevent tests hanging. 
 
-
+### These tests not done at granular level:
 test type | component | file | function | test description
 ----------|-----------|------|----------|-----------------
  unit    | worker    | worker.js | connect | successfully connects to DB  
@@ -66,8 +65,9 @@ test type | component | file | function | test description
 
 ### Monitoring
 
-Some stuff about Heroku and New Relic here please
-Heroku cannot 
+* Some stuff about Heroku and New Relic here please
+
+New Relic cannot monitor the node background processes 
 
 
 ### To Do
