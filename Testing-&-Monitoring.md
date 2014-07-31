@@ -68,7 +68,8 @@ test type | component | file | function | test description
 * Some stuff about Heroku and New Relic here please
 
 New Relic cannot monitor the node background processes 
-
+zoon API needs monitoring
+Plan?
 
 ### To Do
 * ensure error logging is specific and relevant to the error, so Heroku logs can be understood.
