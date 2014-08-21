@@ -4,6 +4,7 @@
 * [Colour Palette](colour palette)
 * [Compositions](Compositions)
 * [Data Mapping](Data mapping)
+* [Handover from KS](Handover from KS)
 * [Home](Home)
 * [Inspiration](Inspiration)
 * [Interim install](Interim install)
