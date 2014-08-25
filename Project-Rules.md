@@ -1,5 +1,5 @@
 The set of projects used by the application are specified in:
-client/data/src/projects.json
+client/data/src/client_projects.json
 
 Test project sets are in the same folder with different suffixes, e.g.:
 client/data/src/projects_anim_test.json
@@ -21,6 +21,7 @@ Project level:
 * sy - 		initial y scale
 * rotation - 		initial rotation
 * animation - 	Project level animations
+* shape_animation -	array of animations applied to shapes listed in shape_id param
 
 Shape level:
 
@@ -30,18 +31,21 @@ Shape level:
 * rotation - 		initial rotation
 * opacity - 		initial opacity
 * fill - 		initial fill colour
-* animation - 	Shape level animations
+* animation - 	Shape level animations applied to shapes in 
 
 Animations:
 Parameters for all animations using time-series data:
 
 * type - 		Animation type. Determines which parameters required
 * dataType - 	Classification data: ‘c’, User data: ‘u’
-* data - 		Time-series data to use: min, min15, hour, day (todo: add week and month)
+* data - 		Time-series data to use: min, min15, hour, day
 * tween - 	Interpolation function between time series values: id (identity/no tween), linear
 * fn - 		Function applied to time-series values: id (identity/no function), sqrt
 * duration - 	Min and max number of seconds to run through time-series animation. Currently only min value is used.
 * time - 	Initial time in seconds at which to start animation. If duration is 8 seconds and time is 4 seconds, the animation starts half way through time-series data
+* duration_data - 	To change the duration of the loop on each cycle specify a one of the timeseries (min, min15, hour, day). The max and min duration are set by the 'duration' range.
+* time_fn -	Use only in shape_animation rules to set initial time value of each shape. 'random' for a random time. 'index' for evenly spaced times between each shape index.
+* series_len - 	 number of timeseries items to use from most recent. Must be shorter than the full timeseries length. min:60, min15:60, hour:24, day:30
 
 Animation Types
 Generic animation types:
