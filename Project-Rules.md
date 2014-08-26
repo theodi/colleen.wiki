@@ -44,7 +44,7 @@ Parameters for all animations using time-series data:
 * duration - 	Min and max number of seconds to run through time-series animation. Currently only min value is used.
 * time - 	Initial time in seconds at which to start animation. If duration is 8 seconds and time is 4 seconds, the animation starts half way through time-series data
 * duration_data - 	To change the duration of the loop on each cycle specify a one of the timeseries (min, min15, hour, day). The max and min duration are set by the 'duration' range.
-* time_fn -	Use only in shape_animation rules to set initial time value of each shape. 'random' for a random time. 'index' for evenly spaced times between each shape index.
+* time_fn -	Use only in shape_animation rules to set initial time value of each shape (this function will cycle the shape action so the group are not in sync - see milky_way for example). 'random' for a random time. 'index' for evenly spaced times between each shape index.
 * series_len - 	 number of timeseries items to use from most recent. Must be shorter than the full timeseries length. min:60, min15:60, hour:24, day:30
 
 Animation Types
@@ -59,8 +59,9 @@ Generic animation types:
 
 Specific project animations:
 
-* bat - 		parameters for sonar/bouncing animation
-* grass - 		scaling top shape nodes 
+* asteroid - 		shapes are triggered to shoot off screen like a shooting star and fade back into place
+* radio - 		applies gravity-like effect to shapes so they get affected by shapes in the comp that are not tagged with the radio animation type
+* serengeti -           shapes have a fixed face and two nodes (i.e. Bottom Left, Bottom Right), with 'free' nodes able to scale x + y
  
 Top level animation parameters can be changed in config.js:
 
