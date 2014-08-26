@@ -11,15 +11,15 @@ Shape IDs are pulled from the SVG file. Parents and Children are accepted 1, 1.1
 
 Shapes are rendered with ID 1 at the top of the stack. Children are rendered after each parent so sit on top of the parent:
  
-1 (bottom)
-
-1.4
-
-1.3
+1.1 (top)
 
 1.2
 
-1.1 (top)
+1.3
+
+1.4
+
+1 (bottom)
 
 ### Project Rule files
 
