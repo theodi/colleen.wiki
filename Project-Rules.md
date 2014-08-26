@@ -64,10 +64,12 @@ Generic animation types:
 
 * scale -  	sx, sy: min and max scale values
 * rotate - 	rotation: min and max scale values
-* opacity - 	range: min and max opacities
+* opacity - 	range: min and max opacities (NB: children don't inherit)
 * colour - 	fills: Colours, range: min and max in range [0,1]
 * translate -	dir: Direction x or y, range: min and max translation. Scale is the same as svg file.
 * circle - 	speed: min and max number of degrees per second to rotate, radius: radius of circle, in scale of svg file.
+
+(NB: put an underscore in front of any type makes it unrecognised and it will be ignored)
 
 Specific project animations:
 
