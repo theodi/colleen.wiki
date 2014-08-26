@@ -53,7 +53,7 @@ Parameters for all animations using time-series data:
 * data - 		Time-series data to use: min, min15, hour, day
 * tween - 	Interpolation function between time series values: id (identity/no tween), linear
 * fn - 		Function applied to time-series values: id (identity/no function), sqrt
-* duration - 	Min and max number of seconds to run through time-series animation. Currently only min value is used.
+* duration - 	Min and max number of seconds to run through time-series animation. Currently only min value is used. If used with "duration_data" max value is valid.
 * time - 	Initial time in seconds at which to start animation. If duration is 8 seconds and time is 4 seconds, the animation starts half way through time-series data
 * duration_data - 	To change the duration of the loop on each cycle specify a one of the timeseries (min, min15, hour, day). The max and min duration are set by the 'duration' range.
 * time_fn -	Use only in shape_animation rules to set initial time value of each shape (this function will cycle the shape action so the group are not in sync - see milky_way for example). 'random' for a random time. 'index' for evenly spaced times between each shape index.
