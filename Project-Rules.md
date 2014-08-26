@@ -9,6 +9,18 @@ client/data/src/
 
 Shape IDs are pulled from the SVG file. Parents and Children are accepted 1, 1.1, 1.2 etc but not grandchildren. IDs can be grouped into an array to apply an animation to a bunch of objects.
 
+Shapes are rendered with ID 1 at the top of the stack. Children are rendered after each parent so sit on top of the parent:
+ 
+1 (bottom)
+
+1.4
+
+1.3
+
+1.2
+
+1.1 (top)
+
 ### Project Rule files
 
 
