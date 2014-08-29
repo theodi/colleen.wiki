@@ -1,6 +1,6 @@
 ### Tests
 
-The test scripts test the main workers.
+The test scripts test the main workers. Tests are run automatically on git commmit, or can be run manually using `grunt jasmine`.
 
 ### Working tests
 server.js - API between our local database and a client (index.html, chart.html). the timeseries data
@@ -65,11 +65,15 @@ test type | component | file | function | test description
 
 ### Monitoring
 
-* Some stuff about Heroku and New Relic here please
+####Heroku
+Heroku monitors nodes - if they are idle, they are put to sleep; if they crash they are restarted. Our ping test will prevent them from falling asleep.
 
-New Relic cannot monitor the node background processes 
-zoon API needs monitoring
-Plan?
+####ServerDensity
+There are two watchers set up on [ServerDensity](https://theodi.serverdensity.io):
+* **We Need Us staging api**
+  * This check calls the `/isupdating` URL on the app, which returns a JSON string of `{"status":1}` if data has been received from the zoon API within the last 6 hours. 
+* **We Need Us staging app**
+  * This check calls the `/ping` URL on the app, which returns a JSON string of `{"status":1}` if the server script is able to connect to the database and issue a simple query. A positive result here indicates that heroku, node, the app and the database are all working.
 
 ### To Do
 * ensure error logging is specific and relevant to the error, so Heroku logs can be understood.
