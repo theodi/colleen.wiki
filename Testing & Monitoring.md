@@ -12,7 +12,7 @@ There are two watchers set up on [ServerDensity](https://theodi.serverdensity.io
 
 ### Logging
 
-Each worker function logs errors with a function name and error type.
+Each worker function logs errors with a function name and error info. See [Heroku logs](https://devcenter.heroku.com/articles/logging).
 
 ### Tests
 
