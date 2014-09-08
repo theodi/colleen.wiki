@@ -10,6 +10,7 @@ There are two watchers set up on [ServerDensity](https://theodi.serverdensity.io
 * **We Need Us staging app**
   * This check calls the `/ping` URL on the app, which returns a JSON string of `{"status":1}` if the server script is able to connect to the database and issue a simple query. A positive result here indicates that heroku, node, the app and the database are all working.
 
+Any other failures (such as the servers not responding at all) are reported by the generic "ungrouped" checker.
 ### Logging
 
 Each worker function logs errors with a function name and error info. See [Heroku logs](https://devcenter.heroku.com/articles/logging).
