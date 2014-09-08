@@ -1,6 +1,7 @@
 * [About this project](About this project)
 * [API](API)
 * [Audio](Audio)
+* [Load testing](Load-testing)
 * [Colour Palette](colour palette)
 * [Compositions](Compositions)
 * [Data Mapping](Data mapping)
