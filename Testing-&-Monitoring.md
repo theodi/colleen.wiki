@@ -34,13 +34,15 @@ Tests not done
 * housekeeping - to check the un-required data isn't backing up in the database
 * timeseries - to check the timeseries data is correct (can be matched to a hardcoded timeseries in the same way that the zoon API data is tested
 
+======
+
 KS Concerns around node.js rather than python
 * what will happen to the database if it gets a lot of users? - no answer to this yet. load balancing? How does Heroku manage this?
 
 We are using the [Jasmine-node](https://github.com/mhevery/jasmine-node) framework.
 Note - KS had to rollback Jasmine-node version to prevent tests hanging. 
 
-### These tests not done at granular level:
+### These tests not done by KS at granular level:
 test type | component | file | function | test description
 ----------|-----------|------|----------|-----------------
  unit    | worker    | worker.js | connect | successfully connects to DB  
