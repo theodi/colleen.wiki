@@ -68,6 +68,7 @@ Generic animation types:
 * colour - 	fills: Colours, range: min and max in range [0,1]
 * translate -	dir: Direction x or y, range: min and max translation. Scale is the same as svg file.
 * circle - 	speed: min and max number of degrees per second to rotate, radius: radius of circle, in scale of svg file.
+* point_translate - shape points translate within rangeX and rangeY.
 
 (NB: put an underscore in front of any type makes it unrecognised and it will be ignored)
 
@@ -86,4 +87,3 @@ Top level animation parameters can be changed in config.js:
 * bgScaleAnim:{"type":"scale","data":"day","sx":[0.02,0.25],"sy":[0.02,0.25],"tween":"linear","fn":"id"}, // background animation scale rule
 * bgScaleAnimDurationRange:[220.0,380.0], // background animation scale rule duration range (seconds)
 * changeFocusDuration:[100000,120000] // change duration of focus project switch. random number between range (seconds)
-
