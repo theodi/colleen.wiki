@@ -1,6 +1,6 @@
 * [About this project](About this project)
 * [API](API)
-* [Audio](Audio)
+* [Sound Engine](Sound Engine)
 * [Load testing](Load-testing)
 * [Colour Palette](colour palette)
 * [Compositions](Compositions)
