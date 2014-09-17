@@ -60,11 +60,11 @@ Randomly triggers a one shot sample from one of the two samplers. Samples are pu
 ####returns
 The filename of the triggered sample. 
 
-###setSceneLayersMix
+###setSceneLayersMix(value)
+The value should be between 0-1. All of the available layers of the current scene are spread over this range and gradually stacked by fading in. For example if you have 2 layers a value between 0-0.5 will fade in control the volume of the first layer, and 0.5-1 will control the volume of the seconds layer, while the first one keeps playing.
 
-  triggerSampler: triggerSampler,
-  setSceneLayersMix: setSceneLayersMix,
-  setBaseLayersMix: setBaseLayersMix
+###setBaseLayersMix(value)
+Same as setSceneLayersMix but then for controlling the base layers which play continuously throughout all of the scenes.
   
 Soundset Filestructure
 -----------------------
@@ -73,7 +73,7 @@ Each soundset has a file structure to automatically map samples to scenes/projec
 ###__base
 The name __base is reserved. It is used to load special files which play underneath all of the scenes. The volume is controlled with the setBaseLayersMix API.
 
-###Scene folders
+###Scene Folders
 Each scene has a specific content. All of the content is optional.
 
 ####volumes.json
@@ -86,8 +86,14 @@ All of the values are in db, where 0 corresponds to unity gain.
 	  "smplr_a" : -2,
 	  "master" : 0
 	}
+###layers
+This folder can contain multiple files which are used for scene layers. They are stacked in alphabetical order using the API mix functions.
+
+###smplr_a / smplr_b
+All of the files in these folders are added to sampler a and b. The samples are picked randomly so the alphabetical order has no influence.
+
 	
-###Example soundset structure
+###Example Soundset Structure
 
 	.
 	└── exampleset
