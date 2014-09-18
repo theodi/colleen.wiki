@@ -15,6 +15,7 @@
 * [Project Rules](Project Rules)
 * [Popularity](Popularity)
 * [Risk register](Risk register)
+* [S3 notes](S3 notes)
 * [Tech docs](Tech docs)
 * [Technical requirements](Technical requirements)
 * [Testing & Monitoring](Testing-&-Monitoring)
