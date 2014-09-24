@@ -1,4 +1,5 @@
 Site should go full screen.
+
 Small rollover navigation in top let corner: Full Screen / ? / Mute icons
 
 Info appears as an overlay on the main animation.
