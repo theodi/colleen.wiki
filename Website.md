@@ -2,13 +2,20 @@ Site should go full screen.
 
 Small rollover navigation in top let corner: Full Screen / ? / Mute icons
 
-Info appears as an overlay on the main animation.
+Info appears as an overlay on the main animation. Each section is a separate HTML page so we can track which areas are looked at.
 
 Menu:
-* About (default) - about text, newsletter sign-up form, 3 x sponsor logos (small)
-* Artist - JF biog and statement about the work
-* Data - text on the data we've used, click to access chart.html in new window, info about SOCIAM
-* License - text about licence and how work like this can be open-sourced
-* News - updates and links to newsletters (in future)
-* Credits - team and sponsors (with images and links)
-* Contact - newsletter sign-up and ODI and Propela contact details for speaking enquiries
+* About (default) - fa_info_circle - about text, newsletter sign-up form, 3 x sponsor logos (small)
+* Artist - fa-lightbulb - JF biog and statement about the work
+* Data - fa-bar-chart - text on the data we've used, click to access chart.html in new window, info about SOCIAM
+* License - fa_copyright - text about licence and how work like this can be open-sourced
+* News - fa-newspaper - updates and links to newsletters (in future)
+* Credits - fa_group - team and sponsors (with images and links)
+* Contact - fa_comments - newsletter sign-up and ODI and Propela contact details for speaking enquiries
+
+Add G-Analytics (the code is in current website as provided by The Space)
+
+Also add a way to share via: twitter / fb / email
+
+
+
