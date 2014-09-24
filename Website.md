@@ -4,7 +4,7 @@ Small rollover navigation in top let corner: Full Screen / ? / Mute icons
 
 This is as close as you can get to full screen in JavaScript:
 
-<script type="text/javascript">
+    <script type="text/javascript">
     window.onload = maxWindow;
 
     function maxWindow() {
@@ -23,7 +23,7 @@ This is as close as you can get to full screen in JavaScript:
         }
     }
 
-</script> 
+    </script> 
 
 
 Info appears as an overlay on the main animation. Each section is a separate HTML page so we can track which areas are looked at.
@@ -40,4 +40,3 @@ Menu:
 Add G-Analytics (the code is in current website as provided by The Space)
 
 Also add a way to share via: twitter / fb / email
-
