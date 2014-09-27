@@ -1,6 +1,8 @@
 Site should go full screen.
 
-Small rollover navigation in top let corner: Full Screen / ? / Mute icons
+Small rollover navigation in top let corner: i / Full Screen / Sound icons
+
+When rollover i a drop down icon list appears that matches menu. Click to launch overlay in centre of window. (what happens on a small screen?)
 
 This is as close as you can get to full screen in JavaScript:
 
