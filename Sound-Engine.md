@@ -1,7 +1,8 @@
-
 ZN Soundengine
 ==================
 Developed by [Thijs Koerselman](http://www.vauxlab.com)
+
+The sound engine code can be found in client/js/soundengine.js. The WNU project didn't have a CommonJS or AMD module structure. I have chosen to develop the engine using CommonJs modules and in order to integrate it easily this file is a compiled version together with its dependencies. The original source can easily be extracted from it since it's not minified.
 
 Options
 -------------
@@ -91,7 +92,6 @@ This folder can contain multiple files which are used for scene layers. They are
 
 ###smplr_a / smplr_b
 All of the files in these folders are added to sampler a and b. The samples are picked randomly so the alphabetical order has no influence.
-
 	
 ###Example Soundset Structure
 
@@ -133,3 +133,4 @@ All of the files in these folders are added to sampler a and b. The samples are 
 	        │   ├── smp_tone_ring8.mp3
 	        │   └── smp_tone_ring9.mp3
 	        └── volumes.json
+
