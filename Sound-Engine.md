@@ -136,4 +136,4 @@ All of the files in these folders are added to sampler a and b. The samples are 
 
 Testing
 -----------------------
-A testpage is available to test the engine and its API as a standalone component. It is served on /sound/test.
+A page is available to test the engine and its API as a standalone component. It is served on /sound/test.
