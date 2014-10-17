@@ -134,3 +134,6 @@ All of the files in these folders are added to sampler a and b. The samples are 
 	        │   └── smp_tone_ring9.mp3
 	        └── volumes.json
 
+Testing
+-----------------------
+A testpage is available to test the engine and its API as a standalone component. It is served on /sound/test.
