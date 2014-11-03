@@ -2,7 +2,7 @@ ZN Soundengine
 ==================
 Developed by [Thijs Koerselman](http://www.vauxlab.com)
 
-The sound engine code can be found in client/js/soundengine.js. The WNU project didn't have a CommonJS or AMD module structure. I have chosen to develop the engine using CommonJs modules and in order to integrate it easily this file is a compiled version together with its dependencies. The original source can easily be extracted from it since it's not minified.
+The sound engine code can be found in client/js/soundengine.js. The WNU project didn't have a CommonJS or AMD module structure. The engine was developed using CommonJs modules and in order to integrate it easily this file is a compiled version together with its dependencies. The original source can easily be extracted from it since it's not minified.
 
 Options
 -------------
