@@ -69,6 +69,7 @@ Generic animation types:
 * translate -	dir: Direction x or y, range: min and max translation. Scale is the same as svg file.
 * circle - 	speed: min and max number of degrees per second to rotate, radius: radius of circle, in scale of svg file. Make angle negative for anti-clockwise movement.
 * point_translate - shape points translate within rangeX and rangeY.
+* trail - 	leave a ghost of the shape behind
 
 (NB: put an underscore in front of any type makes it unrecognised and it will be ignored)
 
