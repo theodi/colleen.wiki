@@ -8,4 +8,4 @@ Viewers will be able to affect We Need Us by interacting with the website that p
 
 The work will be created for display on a large projection through to small devices using current web technologies.
 
-It was commissioned by The Space and the Open Data Institute
+It was commissioned by [The Space](http://www.thespace.org) and the [Open Data Institute](http://theodi.org)
