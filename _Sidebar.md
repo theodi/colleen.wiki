@@ -1,4 +1,5 @@
 * [About this project](About this project)
+* [Adding a new project](Adding a new project)
 * [API](API)
 * [Colour Palette](colour palette)
 * [Compositions](Compositions)
